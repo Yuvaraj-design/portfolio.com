@@ -1,0 +1,87 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: #00bcd4;
+  color: rgb(223, 24, 24);
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Projects Section */
+.projects {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.projects h2 {
+  margin-bottom: 20px;
+}
+.project-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.project-card {
+  flex: 1;
+  min-width: 250px;
+  background: #2c0fd0;
+  color: #fff; /* make text visible on dark card */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Contact Section */
+.contact {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+input, textarea, button {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #f10db4;
+}
+button {
+  background: #00bcd4;
+  color: rgb(101, 242, 14);
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #0097a7;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f0a607;
+  margin-top: 30px;
+}
+
